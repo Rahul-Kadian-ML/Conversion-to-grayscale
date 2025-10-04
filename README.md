@@ -8,7 +8,6 @@ The program allows you to safely load an image, handle errors if the file is mis
 ---
 
 ## Features
-- User can input the image filename at runtime.
 - Checks if the image file exists and prints a friendly error if it does not.
 - Converts the image to grayscale.
 - Displays the grayscale image in a window.
